@@ -55,17 +55,18 @@ C. Yeung, et al. Global Inverse Design across Multiple Photonic Structure Classe
 ## 🔬 Citation
 If this work helps your research, please cite the corresponding paper (preprint/manuscript):
 
-Warrier, S. R., & Dontabhaktuni, J. (2025). *Hybrid Quantum-Classical Inverse Design of Metasurfaces for Tailored Narrow Band Absorption*. arXiv preprint, arXiv:2507.18127 ([arxiv](https://arxiv.org/abs/2507.18127))
+Warrier, S.R., Dontabhaktuni, J. Hybrid Quantum-Classical Inverse Design of Metasurfaces for Tailored High Q-factor Response. ([Appl. Phys. A 132, 331 (2026)](https://doi.org/10.1007/s00339-026-09503-4))
 
 
 ```bibtex
-@misc{warrier2025abs,
-  title = {Hybrid Quantum-Classical Inverse Design of Metasurfaces for Tailored Narrow Band Absorption},
-  author = {Warrier, Sreeraj Rajan and Dontabhaktuni, J.},
-  arxivPrefix = {arXiv},
-  year = {2025},
-  eprint = {2507.18132},
-  url = {https://arxiv.org/abs/2507.18127}
+@article{Warrieretal2026,
+  author  = {Warrier, Sreeraj Rajan. and Dontabhaktuni, Jayasri},
+  title   = {Hybrid Quantum-Classical Inverse Design of Metasurfaces for Tailored High Q-factor Response},
+  journal = {Applied Physics A},
+  year    = {2026},
+  volume  = {132},
+  pages   = {331},
+  doi     = {10.1007/s00339-026-09503-4}
 }
 ```
 
