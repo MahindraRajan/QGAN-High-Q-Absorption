@@ -2,6 +2,10 @@
 
 **LaSt-QGAN** (Latent-Style Quantum GAN) is a **hybrid quantum-classical framework** that performs inverse design of metasurfaces to achieve **tailored high-Q (up to 10⁴)** narrow-band absorption and controlled unidirectionality, with major reductions in data and runtime.
 
+<p align="center">
+  <img src="https://github.com/MahindraRajan/QGAN-High-Q-Absorption/blob/main/artworks/publication.png" width="700" />
+</p>
+
 ---
 
 ## 🌟 Highlights
