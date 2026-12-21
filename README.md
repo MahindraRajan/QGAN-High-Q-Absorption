@@ -52,6 +52,16 @@ C. Yeung, et al. Global Inverse Design across Multiple Photonic Structure Classe
 
 ---
 
+## 🛠️ Installation
+
+Install the required Python packages using [`requirements.txt`](requirements.txt) (**Python ≥ 3.11** required for PennyLane 0.45.1):
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
 ## 🔬 Citation
 If this work helps your research, please cite the corresponding paper (preprint/manuscript):
 
