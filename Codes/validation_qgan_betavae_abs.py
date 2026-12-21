@@ -16,7 +16,7 @@ import pandas as pd
 import cv2
 import os
 import pennylane as qml
-from models.models import BetaVAE, QuantumGenerator
+from models import BetaVAE, QuantumGenerator
 
 #Location of Saved Generator and beta-VAE
 genDir = "C:/.../final_generator_qgan_betavae_abs.pth"

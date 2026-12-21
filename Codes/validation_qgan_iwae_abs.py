@@ -16,7 +16,7 @@ import pandas as pd
 import cv2
 import os
 import pennylane as qml
-from models.models import IWAE, QuantumGenerator
+from models import IWAE, QuantumGenerator
 
 #Location of Saved Generator and IWAE
 genDir = "/dgxb_home/se21pphy004/Multiclass_Metasurface/final_generator_qgan_iwae_abs.pth"
